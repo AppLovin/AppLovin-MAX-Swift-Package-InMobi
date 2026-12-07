@@ -14,7 +14,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git", from: "13.0.0"),
-        .package(url: "https://github.com/InMobi/InMobiSDK-Swift-Package.git", exact: "11.5.0")
+        .package(url: "https://github.com/InMobi/InMobiSDK-Swift-Package.git", exact: "11.6.0")
     ],
     targets: [
         .target(
@@ -28,8 +28,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AppLovinMediationInMobiAdapter",
-            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/inmobi-adapter/AppLovinMediationInMobiAdapter-11.5.0.0.zip",
-            checksum: "a28a3b9f3edafe2bc37fe2c7d7a534560175cba7524fb5de8c4c540370ea8a7c"
+            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/inmobi-adapter/AppLovinMediationInMobiAdapter-11.6.0.0.zip",
+            checksum: "f51aba90425c042d15216fccc48a4f740882716598f2ad30c1528ca4cccdc911"
         )
     ]
 )
